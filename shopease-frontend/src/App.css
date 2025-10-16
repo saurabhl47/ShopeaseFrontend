@@ -1,0 +1,64 @@
+﻿/* Global styles using teacher's palette */
+:root {
+  --bg: #FFFFFF;
+  --text: #000000;
+  --primary: #2563EB; /* gradient base */
+  --hover: #3B82F6;
+  --button: #FFC107;
+  --font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Links */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--hover);
+  text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: var(--button);
+  color: #111;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #e0a800;
+}
+
+/* Header */
+.header {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, var(--primary), var(--hover));
+  color: #fff;
+}
+
+/* Container */
+.container {
+  padding: 24px;
+}
